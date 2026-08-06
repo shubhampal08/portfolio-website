@@ -20,6 +20,7 @@ A responsive Restaurant Menu Website developed using HTML, CSS, and JavaScript. 
 
 **Shubham Kumar**
 
-GitHub: [shubhampal08] (https://github.com/shubhampal08)
-LinkedIn: [Shubham Kumar] (https://www.linkedin.com/in/shubham-kumar-2a150032a/)
+GitHub: [shubhampal08](https://github.com/shubhampal08)
+
+LinkedIn: [Shubham Kumar](https://www.linkedin.com/in/shubham-kumar-2a150032a/)
 
